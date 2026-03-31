@@ -1,0 +1,13 @@
+TaskFlow helps students manage tasks efficiently.
+
+Users:
+Students
+
+Problem:
+Students struggle with managing tasks.
+
+Features:
+Add, complete, delete, filter, deadlines
+
+System:
+Runs in browser using local storage

@@ -1,0 +1,13 @@
+TaskFlow is a simple planner system.
+
+Goal:
+Improve student productivity
+
+Scope:
+Task management with basic features
+
+Tech:
+HTML, CSS, JS
+
+Plan:
+Design → Build → Test → Deploy

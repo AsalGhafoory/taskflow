@@ -1,0 +1,57 @@
+Project Name: TaskFlow – Smart Student Planner
+
+1. Introduction
+TaskFlow is a web-based productivity application designed to help students effectively manage daily tasks and deadlines. The system focuses on simplicity, usability, and reliability.
+
+2. Problem Statement
+Students often struggle with organizing tasks, leading to missed deadlines and reduced productivity. Existing solutions are often overly complex or not tailored for quick daily use.
+
+3. Objectives
+- Provide a lightweight task management solution
+- Improve productivity through task tracking
+- Ensure ease of use with minimal learning curve
+
+4. Methodology
+An Agile-inspired iterative development approach was used. The project was developed in stages, including planning, design, implementation, testing, and refinement.
+
+5. System Design
+The system follows a client-side architecture:
+- HTML for structure
+- CSS for UI/UX design
+- JavaScript for logic and state management
+
+Local storage is used to simulate persistent data storage.
+
+6. Features
+- Task creation with deadlines
+- Task completion tracking
+- Task deletion
+- Dynamic filtering (All / Active / Completed)
+- Persistent storage using localStorage
+- Real-time UI updates
+- Empty state feedback
+- Filter state highlighting for improved UX
+
+7. Implementation Details
+The application uses DOM manipulation and event-driven programming. A key challenge involved maintaining correct task indexing during filtering, which was solved by mapping original indices to filtered tasks.
+
+8. Testing
+Manual testing was conducted to verify:
+- Task addition and deletion
+- Completion toggling
+- Filtering correctness
+- Persistence after page reload
+- Edge-case handling (empty inputs, filter transitions)
+
+9. Deployment
+The system runs in any modern web browser without additional setup. This ensures accessibility and ease of use.
+
+10. Maintenance & Future Improvements
+Future enhancements include:
+- Backend integration for cloud storage
+- User authentication
+- Task editing and categorization
+- Cross-device synchronization
+
+11. Reflection
+The project successfully demonstrates core software development lifecycle phases and emphasizes usability, stability, and clean interface design.

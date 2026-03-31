@@ -1,0 +1,5 @@
+Project developed across stages:
+Planning, design, implementation, testing.
+
+Current:
+Fully working system with UI and persistence.

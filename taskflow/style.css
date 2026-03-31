@@ -1,0 +1,148 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f6f8ff, #eef1ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .app {
+    width: 420px;
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    text-align: center;
+  }
+  
+  h1 {
+    margin: 0;
+    font-size: 32px;
+    color: #333;
+  }
+  
+  .subtitle {
+    color: #888;
+    margin-bottom: 20px;
+  }
+  
+  .input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+  }
+  
+  input:focus {
+    outline: none;
+    border-color: #6c63ff;
+  }
+  
+  button {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #6c63ff;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  button:hover {
+    background: #574fd6;
+  }
+  
+  .filters {
+    margin-top: 15px;
+  }
+  
+  .filters button {
+    background: #eee;
+    color: #555;
+  }
+  
+  .filters button:hover {
+    background: #ddd;
+  }
+  
+  ul {
+    padding: 0;
+    margin-top: 20px;
+  }
+  
+  li {
+    list-style: none;
+    background: #f9f9f9;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .task-text {
+    text-align: left;
+  }
+  
+  .completed .task-text {
+    text-decoration: line-through;
+    color: #aaa;
+  }
+  
+  .task-buttons button {
+    margin-left: 5px;
+    padding: 6px 8px;
+  }
+  
+  .complete-btn {
+    background: #4caf50;
+  }
+  
+  .delete-btn {
+    background: #ff4d4d;
+  }
+  
+  #emptyState {
+    color: #aaa;
+    margin-top: 15px;
+  }
+  .filters button.active-filter {
+    background: #6c63ff;
+    color: white;
+  }
+  button {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+  
+  .task-text small {
+    color: #999;
+    font-size: 12px;
+  }
+  
+  li {
+    transition: all 0.2s ease;
+  }
+  
+  li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+  }
+  
+  .app {
+    animation: fadeIn 0.6s ease;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
